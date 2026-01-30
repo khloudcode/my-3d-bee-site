@@ -1,0 +1,59 @@
+/* أهم جزء: الخلفية السوداء */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000000 !important; /* أسود فخم */
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+#container3D {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 0; /* النحلة ورا الكلام */
+}
+
+.section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 10%;
+    position: relative;
+    z-index: 1; /* الكلام فوق النحلة */
+    pointer-events: none;
+}
+
+h1 {
+    font-size: 5rem;
+    margin: 0;
+    /* لون ذهبي عشان ينور مع النحلة */
+    color: #ffcc00; 
+    text-transform: uppercase;
+    text-shadow: 0 0 20px rgba(255, 204, 0, 0.6);
+}
+
+p {
+    font-size: 1.5rem;
+    max-width: 500px;
+    color: #cccccc;
+}
+
+/* كود إضافة الوردة في زاوية الشاشة */
+body::after {
+    content: "";
+    position: fixed;
+    bottom: -30px; /* مكانها تحت خالص */
+    right: -30px;  /* متطرفة على اليمين */
+    width: 350px;  /* حجمها (تقدري تكبريه أو تصغريه) */
+    height: 350px;
+    background-image: url('flower.png'); /* تأكدي إن الصورة في نفس الفولدر واسمها flower.png */
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 10; /* عشان تكون ظاهرة بوضوح */
+    pointer-events: none; /* عشان ما تمنعكيش من الضغط على أي حاجة تحتها */
+}
